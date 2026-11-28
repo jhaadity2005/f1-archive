@@ -1,0 +1,9 @@
+regime_id,start_year,end_year,gp_points_json,fastest_lap_pts,sprint_points_json,best_n_wdc,notes,source_url
+1950_1959,1950,1959,"[8,6,4,3,2]",1,"[]",1,Shared drives split points 1950-57; WCC began 1958,https://en.wikipedia.org/wiki/List_of_Formula_One_points_systems
+1960,1960,1960,"[8,6,4,3,2,1]",0,"[]",1,Points extended to P6; fastest lap point dropped,https://en.wikipedia.org/wiki/List_of_Formula_One_points_systems
+1961_1990,1961,1990,"[9,6,4,3,2,1]",0,"[]",1,Best N results counted for WDC; all cars counted for WCC from 1979,https://en.wikipedia.org/wiki/List_of_Formula_One_points_systems
+1991_2002,1991,2002,"[10,6,4,3,2,1]",0,"[]",0,All season results counted for WDC,https://en.wikipedia.org/wiki/List_of_Formula_One_points_systems
+2003_2009,2003,2009,"[10,8,6,5,4,3,2,1]",0,"[]",0,Points expanded to top 8,https://en.wikipedia.org/wiki/List_of_Formula_One_points_systems
+2010_2018,2010,2018,"[25,18,15,12,10,8,6,4,2,1]",0,"[]",0,Modern 25-pt top-10 scale; 2014 Abu Dhabi double points,https://en.wikipedia.org/wiki/List_of_Formula_One_points_systems
+2019_2024,2019,2024,"[25,18,15,12,10,8,6,4,2,1]",1,"[8,7,6,5,4,3,2,1]",0,Fastest lap +1 in top 10; Sprints 3-2-1 in 2021 and 8-1 from 2022,https://en.wikipedia.org/wiki/List_of_Formula_One_points_systems
+2025_2026,2025,2026,"[25,18,15,12,10,8,6,4,2,1]",0,"[8,7,6,5,4,3,2,1]",0,Fastest lap bonus point abolished from 2025; Sprints pay top 8,https://www.keithprowsetravel.com/blog/point-system-for-formula-1/

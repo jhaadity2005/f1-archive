@@ -1,0 +1,26 @@
+lineage_id,base_location,canonical_name,constructor_ref,display_name,start_year,end_year,notes,source_url
+enstone,Enstone (UK),Enstone Lineage (Toleman to Alpine),toleman,Toleman,1981,1985,Original Enstone/Witney entry acquired by Benetton ahead of 1986,https://en.wikipedia.org/wiki/Alpine_F1_Team
+enstone,Enstone (UK),Enstone Lineage (Toleman to Alpine),benetton,Benetton,1986,2001,Bought by Renault in 2000 and rebranded for 2002,https://en.wikipedia.org/wiki/Renault_in_Formula_One
+enstone,Enstone (UK),Enstone Lineage (Toleman to Alpine),renault,Renault,2002,2011,2011 raced as Renault chassis under Lotus Renault GP sponsorship,https://en.wikipedia.org/wiki/Renault_in_Formula_One
+enstone,Enstone (UK),Enstone Lineage (Toleman to Alpine),lotus_f1,Lotus F1 Team,2012,2015,Genii Capital era before Renault reacquisition for 2016,https://en.wikipedia.org/wiki/Alpine_F1_Team
+enstone,Enstone (UK),Enstone Lineage (Toleman to Alpine),renault,Renault,2016,2020,Works return before Alpine rebrand,https://en.wikipedia.org/wiki/Renault_in_Formula_One
+enstone,Enstone (UK),Enstone Lineage (Toleman to Alpine),alpine,Alpine,2021,2026,Switched from Renault to Mercedes customer PUs for 2026,https://www.formula1.com/en/latest/article/who-are-the-2026-formula-1-teams.1lkaenQFrnBNcRxQo28Ckv
+brackley,Brackley (UK),Brackley Lineage (Tyrrell to Mercedes),tyrrell,Tyrrell,1970,1998,Assets acquired by British American Racing for 1999,https://www.formula1.com/en/information/mercedes-year-by-year.45gq1OShE3U1H5iEJSVtNd
+brackley,Brackley (UK),Brackley Lineage (Tyrrell to Mercedes),bar,BAR,1999,2005,Full ownership assumed by Honda for 2006,https://www.formula1.com/en/information/mercedes-year-by-year.45gq1OShE3U1H5iEJSVtNd
+brackley,Brackley (UK),Brackley Lineage (Tyrrell to Mercedes),honda,Honda,2006,2008,Management buyout by Ross Brawn ahead of 2009,https://www.formula1.com/en/information/mercedes-year-by-year.45gq1OShE3U1H5iEJSVtNd
+brackley,Brackley (UK),Brackley Lineage (Tyrrell to Mercedes),brawn,Brawn GP,2009,2009,Won 2009 WDC & WCC with Mercedes engines before Mercedes buyout,https://www.formula1.com/en/information/mercedes-year-by-year.45gq1OShE3U1H5iEJSVtNd
+brackley,Brackley (UK),Brackley Lineage (Tyrrell to Mercedes),mercedes,Mercedes,2010,2026,Works Mercedes team; 2026 Constructors Champion,https://www.formula1.com/en/information/mercedes-year-by-year.45gq1OShE3U1H5iEJSVtNd
+hinwil,Hinwil (Switzerland),Hinwil Lineage (Sauber to Audi),sauber,Sauber,1993,2005,Original Swiss entry before BMW majority stake,https://en.wikipedia.org/wiki/Sauber_Motorsport
+hinwil,Hinwil (Switzerland),Hinwil Lineage (Sauber to Audi),bmw_sauber,BMW Sauber,2006,2010,Retained BMW Sauber name in 2010 with Ferrari engines for commercial rights,https://en.wikipedia.org/wiki/Sauber_Motorsport
+hinwil,Hinwil (Switzerland),Hinwil Lineage (Sauber to Audi),sauber,Sauber,2011,2018,Independent Sauber era,https://en.wikipedia.org/wiki/Sauber_Motorsport
+hinwil,Hinwil (Switzerland),Hinwil Lineage (Sauber to Audi),alfa,Alfa Romeo,2019,2023,Title-sponsored Sauber entry,https://en.wikipedia.org/wiki/Sauber_Motorsport
+hinwil,Hinwil (Switzerland),Hinwil Lineage (Sauber to Audi),kick_sauber,Kick Sauber,2024,2025,Transitional identity after Audi acquisition,https://www.formula1.com/en/latest/article/team-preview-audi-all-you-need-to-know-about-the-team-ahead-of-the-2026-f1.5y9HVx7EdVeUf5Mz26dbDg
+hinwil,Hinwil (Switzerland),Hinwil Lineage (Sauber to Audi),audi,Audi,2026,2026,Works Audi team and power unit debut in 2026,https://www.formula1.com/en/latest/article/who-are-the-2026-formula-1-teams.1lkaenQFrnBNcRxQo28Ckv
+milton_keynes,Milton Keynes (UK),Milton Keynes Lineage (Stewart to Red Bull),stewart,Stewart,1997,1999,Purchased by Ford after 1999,https://en.wikipedia.org/wiki/Stewart_Grand_Prix
+milton_keynes,Milton Keynes (UK),Milton Keynes Lineage (Stewart to Red Bull),jaguar,Jaguar,2000,2004,Purchased by Red Bull GmbH in late 2004,https://en.wikipedia.org/wiki/Stewart_Grand_Prix
+milton_keynes,Milton Keynes (UK),Milton Keynes Lineage (Stewart to Red Bull),red_bull,Red Bull Racing,2005,2026,Runs Red Bull Ford Powertrains in 2026,https://www.formula1.com/en/latest/article/how-many-power-unit-components-has-each-driver-used-in-2026-so-far.6DLZYWn0uEpsB0409mFRTF
+faenza,Faenza (Italy),Faenza Lineage (Minardi to Racing Bulls),minardi,Minardi,1985,2005,Purchased by Red Bull GmbH after 2005,https://en.wikipedia.org/wiki/Racing_Bulls
+faenza,Faenza (Italy),Faenza Lineage (Minardi to Racing Bulls),toro_rosso,Toro Rosso,2006,2019,Red Bull junior team,https://en.wikipedia.org/wiki/Racing_Bulls
+faenza,Faenza (Italy),Faenza Lineage (Minardi to Racing Bulls),alphatauri,AlphaTauri,2020,2023,Rebranded for Red Bull fashion label,https://en.wikipedia.org/wiki/Racing_Bulls
+faenza,Faenza (Italy),Faenza Lineage (Minardi to Racing Bulls),rb,RB,2024,2024,Ran as Visa Cash App RB in 2024 only,https://en.wikipedia.org/wiki/Racing_Bulls
+faenza,Faenza (Italy),Faenza Lineage (Minardi to Racing Bulls),racing_bulls,Racing Bulls,2025,2026,Dropped RB initialism from 2025; Red Bull Ford Powertrains in 2026,https://en.wikipedia.org/wiki/Racing_Bulls

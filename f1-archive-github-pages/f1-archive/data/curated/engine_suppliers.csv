@@ -1,0 +1,27 @@
+season_start,season_end,constructor_ref,constructor_name,engine_name,manufacturer,is_works,source_url
+2026,2026,mercedes,Mercedes,Mercedes-AMG F1 M17 E Performance,Mercedes,1,https://www.formula1.com/en/latest/article/how-many-power-unit-components-has-each-driver-used-in-2026-so-far.6DLZYWn0uEpsB0409mFRTF
+2026,2026,mclaren,McLaren,Mercedes-AMG F1 M17 E Performance,Mercedes,0,https://www.formula1.com/en/latest/article/how-many-power-unit-components-has-each-driver-used-in-2026-so-far.6DLZYWn0uEpsB0409mFRTF
+2026,2026,williams,Williams,Mercedes-AMG F1 M17 E Performance,Mercedes,0,https://www.formula1.com/en/latest/article/how-many-power-unit-components-has-each-driver-used-in-2026-so-far.6DLZYWn0uEpsB0409mFRTF
+2026,2026,alpine,Alpine,Mercedes-AMG F1 M17 E Performance,Mercedes,0,https://www.formula1.com/en/latest/article/who-are-the-2026-formula-1-teams.1lkaenQFrnBNcRxQo28Ckv
+2026,2026,ferrari,Ferrari,Ferrari 2026 1.6L V6 Turbo-Hybrid,Ferrari,1,https://www.formula1.com/en/latest/article/how-many-power-unit-components-has-each-driver-used-in-2026-so-far.6DLZYWn0uEpsB0409mFRTF
+2026,2026,haas,Haas F1 Team,Ferrari 2026 1.6L V6 Turbo-Hybrid,Ferrari,0,https://www.formula1.com/en/latest/article/how-many-power-unit-components-has-each-driver-used-in-2026-so-far.6DLZYWn0uEpsB0409mFRTF
+2026,2026,cadillac,Cadillac,Ferrari 2026 1.6L V6 Turbo-Hybrid,Ferrari,0,https://www.formula1.com/en/teams/cadillac
+2026,2026,red_bull,Red Bull Racing,Red Bull Ford Powertrains 2026,Red Bull Ford Powertrains,1,https://www.fia.com/news/f1s-new-era-everything-you-need-to-know-about-how-fia-making-formula-1-more-competitive-more
+2026,2026,racing_bulls,Racing Bulls,Red Bull Ford Powertrains 2026,Red Bull Ford Powertrains,0,https://www.formula1.com/en/latest/article/how-many-power-unit-components-has-each-driver-used-in-2026-so-far.6DLZYWn0uEpsB0409mFRTF
+2026,2026,aston_martin,Aston Martin,Honda RA626H 1.6L V6 Turbo-Hybrid,Honda,1,https://global.honda/en/F1/features/2026_Commentary/regulations/
+2026,2026,audi,Audi,Audi 2026 1.6L V6 Turbo-Hybrid,Audi,1,https://www.formula1.com/en/latest/article/2026-regulations-explained-all-you-need-to-know-about-f1s-new-power-units.14jfv7a36905uDJDdNyfQd
+2014,2025,mercedes,Mercedes,Mercedes 1.6L V6 Turbo-Hybrid,Mercedes,1,https://en.wikipedia.org/wiki/Formula_One_engines
+2014,2025,ferrari,Ferrari,Ferrari 1.6L V6 Turbo-Hybrid,Ferrari,1,https://en.wikipedia.org/wiki/Formula_One_engines
+2021,2025,alpine,Alpine,Renault E-Tech 1.6L V6 Turbo-Hybrid,Renault,1,https://en.wikipedia.org/wiki/Alpine_F1_Team
+2019,2025,red_bull,Red Bull Racing,Honda / RBPT-Honda 1.6L V6 Turbo-Hybrid,Honda,1,https://en.wikipedia.org/wiki/Formula_One_engines
+2021,2025,mclaren,McLaren,Mercedes 1.6L V6 Turbo-Hybrid,Mercedes,0,https://en.wikipedia.org/wiki/Formula_One_engines
+2006,2013,ferrari,Ferrari,Ferrari 056 2.4L V8,Ferrari,1,https://en.wikipedia.org/wiki/Formula_One_engines
+2007,2013,red_bull,Red Bull Racing,Renault RS27 2.4L V8,Renault,0,https://en.wikipedia.org/wiki/Formula_One_engines
+1995,2005,ferrari,Ferrari,Ferrari 3.0L V10,Ferrari,1,https://en.wikipedia.org/wiki/Formula_One_engines
+1995,2005,mclaren,McLaren,Mercedes-Ilmor 3.0L V10,Mercedes,1,https://en.wikipedia.org/wiki/Formula_One_engines
+2000,2005,williams,Williams,BMW P80-P84 3.0L V10,BMW,1,https://en.wikipedia.org/wiki/Formula_One_engines
+1984,1987,mclaren,McLaren,TAG-Porsche TTE PO1 1.5L V6 Turbo,TAG-Porsche,1,https://en.wikipedia.org/wiki/Formula_One_engines
+1988,1992,mclaren,McLaren,Honda RA168E / V10 / V12,Honda,1,https://en.wikipedia.org/wiki/Formula_One_engines
+1967,1983,lotus,Team Lotus,Ford-Cosworth DFV 3.0L V8,Ford-Cosworth,0,https://en.wikipedia.org/wiki/Formula_One_engines
+1970,1983,tyrrell,Tyrrell,Ford-Cosworth DFV 3.0L V8,Ford-Cosworth,0,https://en.wikipedia.org/wiki/Formula_One_engines
+1978,1983,williams,Williams,Ford-Cosworth DFV 3.0L V8,Ford-Cosworth,0,https://en.wikipedia.org/wiki/Formula_One_engines
